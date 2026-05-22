@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <!--
+        Datasource JNDI pour gestusers4.
+        Adaptez url, username et password selon votre installation MySQL.
+        Placez le driver MySQL Connector/J (mysql-connector-j-X.X.X.jar)
+        dans le dossier WEB-INF/lib/ ou dans $TOMCAT_HOME/lib/.
+    -->
+    <Resource
+        name="jdbc/gestusers4DB"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="com.mysql.cj.jdbc.Driver"
+        url="jdbc:mysql://localhost:3306/gestusers4?useSSL=false&amp;serverTimezone=UTC&amp;characterEncoding=UTF-8"
+        username="root"
+        password=""
+        maxTotal="20"
+        maxIdle="10"
+        maxWaitMillis="10000"
+        validationQuery="SELECT 1"
+    />
+</Context>

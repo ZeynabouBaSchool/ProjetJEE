@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --bg-dark: #0a0f1e;
+    --bg-card: #0f172a;
+    --border: #1e3a5f;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-muted: #334155;
+    --blue: #3b82f6;
+    --blue-light: #60a5fa;
+    --blue-accent: #93c5fd;
+    --blue-btn: #2563eb;
+    --red: #f87171;
+    --radius: 4px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+header {
+    padding: 48px;
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.5em;
+    font-weight: 500;
+    color: var(--blue-accent);
+    letter-spacing: -0.5px;
+}
+
+nav {
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 16px 32px;
+    font-size: 0.82em;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-right: 1px solid var(--border);
+    transition: color 0.15s;
+}
+
+nav ul li:first-child a { border-left: 1px solid var(--border); }
+nav ul li a:hover { color: var(--blue-accent); }
+
+section {
+    width: 88%;
+    max-width: 700px;
+    margin: 48px auto;
+    padding: 40px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--blue-accent);
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+form { display: flex; flex-direction: column; gap: 18px; }
+
+label {
+    display: block;
+    font-size: 0.72em;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    padding: 11px 13px;
+    background: #1e293b;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9em;
+    font-weight: 300;
+    color: var(--text-primary);
+    transition: border-color 0.15s;
+}
+
+input:focus { outline: none; border-color: var(--blue); }
+
+input[type="submit"] {
+    width: fit-content;
+    padding: 10px 26px;
+    background: var(--blue-btn);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.82em;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin-top: 4px;
+}
+
+input[type="submit"]:hover { background: #1d4ed8; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+
+table th {
+    font-size: 0.72em;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--blue);
+    padding: 10px 0;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+table td {
+    padding: 13px 0;
+    border-bottom: 1px solid #1e2d4a;
+    font-size: 0.9em;
+    color: var(--text-secondary);
+}
+
+table tr:last-child td { border-bottom: none; }
+table tr:hover td { color: var(--text-primary); }
+
+a { color: var(--blue-light); text-decoration: none; transition: color 0.15s; }
+a:hover { color: var(--blue-accent); }
+
+a[href*="delete"] { color: var(--red); }
+a[href*="delete"]:hover { color: #fca5a5; }
+
+footer {
+    margin-top: 60px;
+    padding: 24px 48px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.78em;
+    background: var(--bg-card);
+}
+
+@media (max-width: 768px) {
+    header { padding: 32px 20px; }
+    section { width: 94%; padding: 28px 20px; margin: 32px auto; }
+    nav ul li a { padding: 12px 16px; font-size: 0.78em; }
+}
